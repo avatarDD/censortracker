@@ -1,6 +1,6 @@
 {
   "name": "Censor Tracker",
-  "version": "2.0.5.421",
+  "version": "2.0.5.714",
   "description": "Censor Tracker",
   "permissions": [
     "tabs",
@@ -8,6 +8,7 @@
     "storage",
     "activeTab",
     "webRequest",
+    "webNavigation",
     "contextMenus",
     "notifications",
     "unlimitedStorage",
