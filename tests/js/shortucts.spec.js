@@ -1,4 +1,4 @@
-import shortcuts from '../src/chrome/js/core/shortcuts'
+import shortcuts from '../../src/chrome/js/core/shortcuts'
 
 describe('Validate URL', () => {
   test('it should return true when URL is valid otherwise false', () => {

@@ -1,4 +1,4 @@
-import sessions from '../src/chrome/js/core/sessions'
+import sessions from '../../src/chrome/js/core/sessions'
 
 beforeEach(() => {
   sessions.requests.clear()
