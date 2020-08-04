@@ -1,7 +1,6 @@
 import { By } from 'selenium-webdriver'
 
-import createDriver from '../../selenium'
-import getPageByFilename from '../../selenium/utils'
+import { createDriver, getPageByFilename } from './selenium'
 
 describe('Testing unavailable pages: unavailable.html and proxy_unavailable.html ', () => {
   const pages = [
@@ -25,5 +24,5 @@ describe('Testing unavailable pages: unavailable.html and proxy_unavailable.html
 
     await browser.findElement(By.id('closeTab')).click()
     await browser.quit()
-  })
+  }, 10000)
 })

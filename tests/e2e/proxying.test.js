@@ -1,4 +1,4 @@
-import createDriver from '../selenium'
+import { createDriver } from './selenium'
 
 describe('Testing the proxying mechanism', () => {
   describe('check if proxying do not work without a timeout for proxy setting up', () => {
@@ -17,7 +17,7 @@ describe('Testing the proxying mechanism', () => {
 
       expect(title).toBe(expectedTitle)
       await browser.quit()
-    }, 30000)
+    }, 6000)
   })
 
   describe('check if proxying works', () => {
@@ -39,7 +39,7 @@ describe('Testing the proxying mechanism', () => {
     it.each(blockedWebsites)('blocked sites should proxied without problems', async ({ url, expectedTitle }) => {
       const browser = await createDriver()
 
-      await browser.sleep(2200)
+      await browser.sleep(3500)
       await browser.get(url)
       const title = await browser.getTitle()
 

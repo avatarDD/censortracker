@@ -2,8 +2,8 @@ import fs from 'fs'
 import { Builder } from 'selenium-webdriver'
 import { Options } from 'selenium-webdriver/chrome'
 
-const createDriver = async () => {
-  const crxData = fs.readFileSync('tests/bin/dist.crx')
+export const createDriver = async () => {
+  const crxData = fs.readFileSync('./tests/e2e/selenium/extension/dist.crx')
   const extension = new Buffer.from(crxData).toString('base64')
   const options = new Options()
 
@@ -21,4 +21,6 @@ const createDriver = async () => {
   return driver
 }
 
-export default createDriver
+export const getPageByFilename = (page) => {
+  return `chrome-extension://kdlhnjelkjadlbccbiecdbiikllklbjo/${page}`
+}
