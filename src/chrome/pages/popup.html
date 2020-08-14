@@ -10,11 +10,13 @@
 <div class="container">
   <div class="main-page">
     <div class="main-page__image">
-      <img id="statusImage" class="image__status"
-           src="images/icons/512x512/normal.png" width="70px" height="70px" alt=""/>
+      <img id="statusImage" class="image__status" src="images/icons/512x512/normal.png"
+           width="75px" height="auto" alt="Status"/>
     </div>
     <div class="main-page__info">
-      <div class="main-page__title" id="statusDomain" hidden>Сайт недоступен</div>
+      <div class="main-page__title current-domain" id="currentDomainHeader" hidden>
+        Сайт недоступен
+      </div>
 
       <div class="main-page__block" id="isNotOriBlock" hidden>
         <div class="block__title">
@@ -48,9 +50,9 @@
       <div class="main-page__block" id="isOriBlock" hidden>
         <div class="block__title">
           <span>Являеся организатором распространения информации</span>
-          <img class="icon__status" src="images/icons/icon_stop.svg" width="24px" height="24px" alt=""/>
+          <img class="icon__status" src="images/icons/status/icon_danger.svg" width="24px" height="24px" alt=""/>
         </div>
-        <div class="block__btn btn-about" id="btnAboutOri">
+        <div class="block__btn btn-about" id="aboutOriButton">
           <span>что это значит</span>
           <svg class="block__btn icon" width="8" height="6" viewBox="0 0 8 6" fill="none"
                xmlns="http://www.w3.org/2000/svg">
@@ -100,7 +102,7 @@
       <div class="main-page__block" id="isForbidden" hidden>
         <div class="block__title">
           <span>Запрещён в России</span>
-          <img class="icon__status" src="images/icons/icon_info.svg" width="24px" height="24px" alt=""/>
+          <img class="icon__status" src="images/icons/status/icon_info.svg" width="24px" height="24px" alt=""/>
         </div>
         <div class="block__btn btn-about" id="btnAboutForbidden">
           <span>что это значит</span>
@@ -124,7 +126,7 @@
         <div class="main-page__title title-disabled">Censor Tracker выключен</div>
         <div class="main-page__block">
           <div class="block__title text-about">
-            Включите, чтобы проверить сайт <span id="currentDomain"></span>
+            Включите, чтобы проверить сайт <span class="current-domain"></span>
           </div>
           <div class="censor-tracker__btn btn-on" id="enableExtension">
             <img class="image__turn-tracker image__turn-tracker-on"
@@ -138,8 +140,11 @@
   </div>
 
   <div class="footer" id="footerTrackerOn" hidden>
-    <div class="block__btn btn-text buy-vpn"><a target="_blank" href="https://vpnlove.me/">Купить VPN <span
-      class="footer__arrow">&rarr;</span></a></div>
+    <div class="block__btn btn-text buy-vpn" style="display: none">
+      <a target="_blank" href="https://vpnlove.me/">
+        Купить VPN <span class="footer__arrow">&rarr;</span>
+      </a>
+    </div>
     <div class="censor-tracker censor-tracker-">
       <div class="censor-tracker__column">
         <div class="censor-tracker__title">Censor Tracker</div>
@@ -155,8 +160,11 @@
   </div>
 
   <div class="footer footer-on" id="footerTrackerOff" hidden>
-    <div class="block__btn btn-text buy-vpn"><a target="_blank" href="https://vpnlove.me/">Купить VPN<span
-      class="footer__arrow">&rarr;</span></a></div>
+    <div class="block__btn btn-text buy-vpn" style="display: none">
+      <a target="_blank" href="https://vpnlove.me/">
+        Купить VPN<span class="footer__arrow">&rarr;</span>
+      </a>
+    </div>
   </div>
 
 </div>
